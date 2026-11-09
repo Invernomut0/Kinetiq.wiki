@@ -1,0 +1,1 @@
+Kinetiq is free and open source (GPL-3.0), built on [Wobbly](https://github.com/jsgrrchg/Wobbly) by José Gurruchaga · [Download](https://github.com/Invernomut0/Kinetiq/releases/latest) · [Buy me a coffee](https://buymeacoffee.com/invernomut0)
